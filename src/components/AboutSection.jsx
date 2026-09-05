@@ -44,11 +44,7 @@ export const AboutSection = () => {
 
               {/* Secondary Button */}
               <a
-<<<<<<< HEAD
-                href="https://drive.google.com/file/d/151-HQUfGbaxraVQP2KEdxYDnVWgn-NC-/view?usp=drive_link"
-=======
                 href="https://drive.google.com/file/d/1ETa6XrsAMohk1Tq-_NbrnfZtZklgsyjT/view?usp=sharing"
->>>>>>> 7f594f8 (ganti tema)
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 sm:flex-none sm:min-w-[180px] flex items-center justify-center px-6 py-3 rounded-xl bg-white/10 dark:bg-slate-800/50 hover:bg-white/20 dark:hover:bg-slate-700/50 backdrop-blur-md border border-white/20 dark:border-slate-600/50 text-white transition-all duration-300 shadow-lg font-medium"
