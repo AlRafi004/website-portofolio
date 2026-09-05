@@ -1,5 +1,4 @@
 import { Navbar } from "../components/Navbar";
-import { BubbleBackground } from "@/components/BubbleBackground";
 import { HeroSection } from "../components/HeroSection";
 import { AboutSection } from "../components/AboutSection";
 import { SkillsSection } from "../components/SkillsSection";
@@ -9,13 +8,8 @@ import { Footer } from "../components/Footer";
 
 export const Home = () => {
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-x-hidden body-light-effect">
-      {/* Background Effects */}
-      <BubbleBackground />
-
-      {/* Navbar */}
+    <div className="min-h-screen bg-transparent text-foreground overflow-x-hidden body-light-effect ai-shell">
       <Navbar />
-      {/* Main Content */}
       <main>
         <HeroSection />
         <AboutSection />
@@ -23,8 +17,6 @@ export const Home = () => {
         <ProjectsSection />
         <ContactSection />
       </main>
-
-      {/* Footer */}
       <Footer />
     </div>
   );
