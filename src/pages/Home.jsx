@@ -1,5 +1,7 @@
 import { Navbar } from "../components/Navbar";
 import { HeroSection } from "../components/HeroSection";
+import { FeaturedWorkSection } from "../components/FeaturedWorkSection";
+import { ExperienceSection } from "../components/ExperienceSection";
 import { AboutSection } from "../components/AboutSection";
 import { SkillsSection } from "../components/SkillsSection";
 import { ProjectsSection } from "../components/ProjectsSection";
@@ -12,6 +14,8 @@ export const Home = () => {
       <Navbar />
       <main>
         <HeroSection />
+        <FeaturedWorkSection />
+        <ExperienceSection />
         <AboutSection />
         <SkillsSection />
         <ProjectsSection />

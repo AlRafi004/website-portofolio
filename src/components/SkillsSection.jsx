@@ -14,6 +14,12 @@ const skills = [
   { name: "Node.js", icon: "/icons/Node.js.png", category: "backend" },
   { name: "MySQL", icon: "/icons/MySQL.png", category: "backend" },
   { name: "PostgreSQL", icon: "/icons/PostgresSQL.png", category: "backend" },
+  // AI & data
+  { name: "PyTorch", icon: "/icons/Python.png", category: "ai-data" },
+  { name: "Hugging Face", icon: "/icons/Python.png", category: "ai-data" },
+  { name: "IndoBERT / NLP", icon: "/icons/Python.png", category: "ai-data" },
+  { name: "Pandas & scikit-learn", icon: "/icons/Jupyter.png", category: "ai-data" },
+  { name: "OpenCV", icon: "/icons/Python.png", category: "ai-data" },
   // Tools
   { name: "Git/GitHub", icon: "/icons/Git.png", category: "tools" },
   { name: "Docker", icon: "/icons/Docker.png", category: "tools" },
@@ -30,7 +36,7 @@ const skills = [
   { name: "Java", icon: "/icons/Java.png", category: "others" },
 ];
 
-const categories = ["all", "frontend", "backend", "tools", "others"];
+const categories = ["all", "ai-data", "frontend", "backend", "tools", "others"];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");
@@ -59,7 +65,7 @@ export const SkillsSection = () => {
                   : "bg-white/10 dark:bg-slate-900/30 text-slate-800 dark:text-slate-200 border-white/20 dark:border-slate-700/50 hover:bg-white/20 dark:hover:bg-slate-800/50"
               )}
             >
-              {category}
+              {category === "ai-data" ? "AI & Data" : category}
             </button>
           ))}
         </div>

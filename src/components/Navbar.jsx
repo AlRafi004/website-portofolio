@@ -5,6 +5,8 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 
 const navItems = [
   { name: "Home", href: "#hero" },
+  { name: "Work", href: "#featured-work" },
+  { name: "Experience", href: "#experience" },
   { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },

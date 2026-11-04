@@ -7,26 +7,18 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useToast } from "@/hooks/use-toast";
-import { useState } from "react";
 import { FaXTwitter, FaWhatsapp } from "react-icons/fa6";
 
 export const ContactSection = () => {
   const { toast } = useToast();
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
   const handleSubmit = (e) => {
     e.preventDefault();
-
-    setIsSubmitting(true);
-
-    setTimeout(() => {
-      toast({
-        title: "Message sent!",
-        description: "Thank you for your message. I'll get back to you soon.",
-      });
-
-      setIsSubmitting(false);
-    }, 1500);
+    const formData = new FormData(e.currentTarget);
+    const subject = encodeURIComponent(`Portfolio message from ${formData.get("name")}`);
+    const body = encodeURIComponent(`Name: ${formData.get("name")}\nEmail: ${formData.get("email")}\n\n${formData.get("message")}`);
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=rafijakson978@gmail.com&su=${subject}&body=${body}`;
+    window.open(gmailUrl, "_blank", "noopener,noreferrer");
+    toast({ title: "Opening Gmail", description: "Review the pre-filled message and send it from your Gmail account." });
   };
 
   return (
@@ -71,10 +63,10 @@ export const ContactSection = () => {
                 </div>
 
                 <a
-                  href="tel:+6287833258830"
+                  href="tel:+6285824512180"
                   className="text-slate-800 dark:text-slate-200 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors font-medium drop-shadow-sm"
                 >
-                  +62 878-3325-8830
+                  +62 858-2451-2180
                 </a>
               </div>
 
@@ -185,16 +177,13 @@ export const ContactSection = () => {
 
               <button
                 type="submit"
-                disabled={isSubmitting}
                 className={cn(
                   "w-full flex items-center justify-center gap-2 px-6 py-3 mt-4 rounded-xl font-medium transition-all duration-300",
-                  isSubmitting
-                    ? "bg-slate-400 text-slate-800 cursor-not-allowed"
-                    : "bg-cyan-500/20 hover:bg-cyan-500/40 backdrop-blur-md border border-cyan-300/30 text-white shadow-[0_0_15px_rgba(34,211,238,0.1)] hover:shadow-[0_0_25px_rgba(34,211,238,0.4)]"
+                  "bg-cyan-500/20 hover:bg-cyan-500/40 backdrop-blur-md border border-cyan-300/30 text-white shadow-[0_0_15px_rgba(34,211,238,0.1)] hover:shadow-[0_0_25px_rgba(34,211,238,0.4)]"
                 )}
               >
-                {isSubmitting ? "Sending..." : "Send Message"}
-                <Send size={18} className={isSubmitting ? "opacity-50" : ""} />
+                Send via Gmail
+                <Send size={18} />
               </button>
             </form>
           </div>
