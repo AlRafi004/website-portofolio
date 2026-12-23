@@ -44,8 +44,8 @@ export const AboutSection = () => {
 
               {/* Secondary Button */}
               <a
-                href="public/projects/Muhammad-Hadianur-Al-Rafi-CV.pdf"
-                download
+                href="/Muhammad-Hadianur-Al-Rafi-CV.pdf"
+                download="Muhammad-Hadianur-Al-Rafi-CV.pdf"
                 className="flex-1 sm:flex-none sm:min-w-[180px] flex items-center justify-center px-6 py-3 rounded-xl bg-white/10 dark:bg-slate-800/50 hover:bg-white/20 dark:hover:bg-slate-700/50 backdrop-blur-md border border-white/20 dark:border-slate-600/50 text-white transition-all duration-300 shadow-lg font-medium"
               >
                 Download CV
